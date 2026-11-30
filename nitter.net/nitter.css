@@ -7,6 +7,16 @@ nav {
     font-family: 'ForkAwesome' !important;
 }
 
+.icon-chart-line::before {
+    content: '\F201' !important;
+    font-family: 'ForkAwesome' !important;
+}
+
+.icon-group::before {
+    content: '\F0C0' !important;
+    font-family: 'ForkAwesome' !important;
+}
+
 .icon-rss::before {
     content: '\F09E' !important;
     font-family: 'ForkAwesome' !important;
