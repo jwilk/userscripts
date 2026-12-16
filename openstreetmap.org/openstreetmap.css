@@ -115,4 +115,9 @@
     font-family: 'ForkAwesome' !important;
 }
 
+.bi-rss-fill::before {
+    content: '\F143';
+    font-family: 'ForkAwesome' !important;
+}
+
 /* vim:set ts=4 sts=4 sw=4 et: */
